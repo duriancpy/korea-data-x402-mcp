@@ -7,7 +7,7 @@ On startup the server reads `/openapi.json` from the API and creates one tool pe
 ## Install
 
 ```bash
-npx -y github:duriancpy/korea-data-x402-mcp
+npx -y korea-data-x402-mcp
 ```
 
 Requires Node 18+.
@@ -27,7 +27,7 @@ Requires Node 18+.
   "mcpServers": {
     "korea-data": {
       "command": "npx",
-      "args": ["-y", "github:duriancpy/korea-data-x402-mcp"],
+      "args": ["-y", "korea-data-x402-mcp"],
       "env": { "X402_PRIVATE_KEY": "<YOUR_BASE_WALLET_PRIVATE_KEY>" }
     }
   }
