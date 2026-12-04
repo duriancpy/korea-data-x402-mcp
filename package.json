@@ -1,0 +1,42 @@
+{
+  "name": "korea-data-x402-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Korean public data (weather, real estate, business status, air quality...) paid per call via x402 USDC on Base",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/stdio-test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "x402",
+    "korea",
+    "public-data",
+    "smithery"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@x402/evm": "^2.33.0",
+    "@x402/fetch": "^2.33.0",
+    "viem": "^2.58.10",
+    "zod": "^4.6.7"
+  },
+  "bin": {
+    "korea-data-x402-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duriancpy/korea-data-x402-mcp"
+  }
+}

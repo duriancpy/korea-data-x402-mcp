@@ -1,0 +1,24 @@
+# Smithery configuration: https://smithery.ai/docs/config#smitheryyaml
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      x402PrivateKey:
+        type: string
+        description: Private key of your own Base wallet holding USDC (signs x402 payments locally). Leave empty to only see prices.
+      apiOrigin:
+        type: string
+        default: https://koreadata-api.pages.dev
+        description: Korea Data API origin.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: Object.assign(
+        { KOREADATA_API_ORIGIN: config.apiOrigin || 'https://koreadata-api.pages.dev' },
+        config.x402PrivateKey ? { X402_PRIVATE_KEY: config.x402PrivateKey } : {}
+      )
+    })
+  exampleConfig:
+    apiOrigin: https://koreadata-api.pages.dev
